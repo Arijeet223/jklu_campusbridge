@@ -4,7 +4,7 @@
     "sender": "assistant",
     "agentName": "🤖 J.A.R.V.I.S.",
     "text": "Hey Aarav Sharma! 👋 I'm J.A.R.V.I.S., your companion for CampusBridge. What are you working on today?",
-    "timestamp": "10:47",
+    "timestamp": "07:15",
     "widgetType": "none",
     "trace": {
       "engine": {
@@ -25,158 +25,48 @@
     }
   },
   {
-    "id": "usr-1795085288430",
+    "id": "usr-1796109406823",
     "sender": "user",
-    "text": "what are active placements",
-    "timestamp": "10:48",
+    "text": "Find me a mentor from my enrolled seniors",
+    "timestamp": "07:16",
     "widgetType": "none"
   },
   {
-    "id": "bot-live-1795085288431",
+    "id": "bot-live-1796109406824",
     "sender": "assistant",
-    "agentName": "🤖 J.A.R.V.I.S.",
-    "text": "You're currently in B.Tech CSE with a CGPA of 8.42 and 0 backlogs. Your profile has verified skills in Python, FastAPI, SQL & Query Optimization, Docker & Linux, targeting [\"Backend Engineer\", \"AI Engineer\"] roles.",
-    "timestamp": "10:48",
-    "widgetType": "none",
+    "agentName": "🎓 J.A.R.V.I.S. Mentorship Registry",
+    "text": "🤖 **J.A.R.V.I.S.:** Querying our enrolled seniors registry under institutional DPDP privacy regulations...\n\n---\n\n🎓 **Enrolled Senior Mentors Available (2)**:\n\n• **Aarav Sharma** (B.Tech CSE • Batch 2026)\n  - **Verified GPA:** `8.42` (Academic Records Verified)\n  - **Top Skills:** Python, FastAPI, SQL & Query Optimization, Docker & Linux, Data Structures & Algorithms, Hybrid RAG & Vector Search\n  - **Contact:** ✉️ [aarav.sharma@university.edu.in](mailto:aarav.sharma@university.edu.in) • 📱 `+919358817045` • ✈️ [@campusbridge_bot](https://t.me/campusbridge_bot)\n\n• **Devansh Gupta** (B.Tech CSE • Batch 2026)\n  - **Verified GPA:** `7.93` (Academic Records Verified)\n  - **Top Skills:** SQL, PostgreSQL, MySQL, Redis, MongoDB, Python\n  - **Contact:** ✉️ [devansh.gupta@jklu.edu.in](mailto:devansh.gupta@jklu.edu.in) • 📱 `+919358817045` • ✈️ [9358817045.0](https://t.me/9358817045.0)\n\nFeel free to connect directly via email, phone, or Telegram for 1-on-1 guidance on placements and coursework!",
+    "timestamp": "07:16",
+    "widgetType": "mentor_list",
     "isStreaming": false,
     "trace": {
-      "intent": "INTENT_1: CONVERSATIONAL_OR_REASONING",
+      "intent": "INTENT_2: SPECIALIST_AGENT_DELEGATION",
+      "delegated_agent": "Senior Mentorship Registry",
       "engine": {
-        "name": "Qwen 2.5 (qwen2.5:7b)",
+        "name": "Multi-Agent Pantheon (Senior Mentorship Registry)",
         "model": "qwen2.5:7b",
-        "latency_ms": 19016.57,
-        "prompt_tokens": 44,
-        "completion_tokens": 34,
-        "total_tokens": 78,
+        "latency_ms": 8.78,
+        "prompt_tokens": 43,
+        "completion_tokens": 116,
+        "total_tokens": 159,
         "degraded_mode": false
       },
       "mcp_tools": [
         {
-          "server": "active-placements",
-          "tool": "query_active_placements",
+          "server": "student-profile",
+          "tool": "student-profile.find_senior_mentors",
           "status": "ALLOWED",
-          "execution_time_ms": 2.75,
-          "summary": "Retrieved 3 placement chunks for Campus Opportunities"
+          "execution_time_ms": 1.2,
+          "summary": "Found 2 opted-in enrolled senior mentors"
         }
       ],
       "rag_chunks": [],
       "guardrail": {
-        "status": "Verified Grounded Dual-RAG",
+        "status": "Verified Grounded",
         "valid_citations": [],
         "hallucinations_detected": 0
       },
-      "total_latency_ms": 19016.57
-    },
-    "citations": []
-  },
-  {
-    "id": "usr-1795085335276",
-    "sender": "user",
-    "text": "eho is ben 10\\",
-    "timestamp": "10:48",
-    "widgetType": "none"
-  },
-  {
-    "id": "bot-live-1795085335276",
-    "sender": "assistant",
-    "agentName": "🤖 J.A.R.V.I.S.",
-    "text": "It seems like you might have meant to ask about your active placements or something else related to your career journey. Could you please provide more details? For instance, are you looking for information on active placements, interview preparation, or something else?\n\nIf you're interested in your current placement drives, I can give you more details on that as well. What would you like to know?",
-    "timestamp": "10:48",
-    "widgetType": "none",
-    "isStreaming": false,
-    "trace": {
-      "intent": "INTENT_1: CONVERSATIONAL_OR_REASONING",
-      "engine": {
-        "name": "Qwen 2.5 (qwen2.5:7b)",
-        "model": "qwen2.5:7b",
-        "latency_ms": 5646.16,
-        "prompt_tokens": 44,
-        "completion_tokens": 66,
-        "total_tokens": 110,
-        "degraded_mode": false
-      },
-      "mcp_tools": [],
-      "rag_chunks": [],
-      "guardrail": {
-        "status": "Verified Grounded Dual-RAG",
-        "valid_citations": [],
-        "hallucinations_detected": 0
-      },
-      "total_latency_ms": 5646.16
-    },
-    "citations": []
-  },
-  {
-    "id": "usr-1795085348665",
-    "sender": "user",
-    "text": "are you a real fried",
-    "timestamp": "10:49",
-    "widgetType": "none"
-  },
-  {
-    "id": "bot-live-1795085348665",
-    "sender": "assistant",
-    "agentName": "🤖 J.A.R.V.I.S.",
-    "text": "Got it! I'm here to help with your career journey and academics. You can think of me as your AI mentor, always ready to provide insights and guidance based on your verified skills and experience.\n\nIf you have any specific questions about your active placements, interview preparation, or anything else related to your studies or career, feel free to ask! 😊\n\nFor now, here are the details of your current placement drive:\n\n- **Placement Drive:** RazorpayX Labs — SDE-1 (Backend & Distributed Systems) (CTC: 18 - 22 LPA, Min CGPA: 7.5)\n  - **Mandatory Skills:** Python, SQL & Query Optimization, Data Structures & Algorithms\n\nYou're well-prepared with skills like Python and FastAPI, which align closely with the mandatory requirements for this drive. Keep up the great work!\n\nIf you need any help with your 72-hour sprint plan or interview preparation, just let me know! 🚀",
-    "timestamp": "10:49",
-    "widgetType": "none",
-    "isStreaming": false,
-    "trace": {
-      "intent": "INTENT_1: CONVERSATIONAL_OR_REASONING",
-      "engine": {
-        "name": "Qwen 2.5 (qwen2.5:7b)",
-        "model": "qwen2.5:7b",
-        "latency_ms": 10226.42,
-        "prompt_tokens": 45,
-        "completion_tokens": 144,
-        "total_tokens": 189,
-        "degraded_mode": false
-      },
-      "mcp_tools": [],
-      "rag_chunks": [],
-      "guardrail": {
-        "status": "Verified Grounded Dual-RAG",
-        "valid_citations": [],
-        "hallucinations_detected": 0
-      },
-      "total_latency_ms": 10226.42
-    },
-    "citations": []
-  },
-  {
-    "id": "usr-1795085365918",
-    "sender": "user",
-    "text": "bro what active opportunities do i have right now available to me",
-    "timestamp": "10:49",
-    "widgetType": "none"
-  },
-  {
-    "id": "bot-live-1795085365918",
-    "sender": "assistant",
-    "agentName": "🤖 J.A.R.V.I.S.",
-    "text": "Great question! Based on your profile and the selected placement drives, you currently have an active opportunity with RazorpayX Labs for the SDE-1 (Backend & Distributed Systems) role. Here are the details:\n\n- **Company:** RazorpayX Labs\n- **Role:** SDE-1 (Backend & Distributed Systems)\n- **CTC Range:** 18 - 22 LPA\n- **Minimum CGPA Requirement:** 7.5\n- **Mandatory Skills:** Python, SQL & Query Optimization, Data Structures & Algorithms\n\nYou have already been selected for this drive and are currently in the placement process. Here are a few steps you can focus on to maximize your chances:\n\n1. **Review Your Resume and Cover Letter:**\n   - Ensure your resume highlights your relevant projects and skills, especially Python, FastAPI, and SQL.\n   - Tailor your cover letter to mention specific achievements from your past projects.\n\n2. **Prepare for Technical Interviews:**\n   - Focus on core concepts in Python, SQL, and data structures.\n   - Practice coding problems on platforms like LeetCode or HackerRank to reinforce your skills.\n   - Prepare real-world examples of how you've used these technologies in previous projects.\n\n3. **Mock Interviews:**\n   - Simulate interview scenarios with friends or mentors who can provide feedback.\n   - Practice explaining your projects and the technologies you've used in a clear, concise manner.\n\n4. **Stay Organized:**\n   - Keep track of any deadlines or important dates related to this placement drive.\n   - Stay calm and confident during the process.\n\nIf you need help with any specific areas or have questions about interview preparation, feel free to ask! I’m here to support you every step of the way. 🚀🌟",
-    "timestamp": "10:49",
-    "widgetType": "none",
-    "isStreaming": false,
-    "trace": {
-      "intent": "INTENT_1: CONVERSATIONAL_OR_REASONING",
-      "engine": {
-        "name": "Qwen 2.5 (qwen2.5:7b)",
-        "model": "qwen2.5:7b",
-        "latency_ms": 18718.21,
-        "prompt_tokens": 52,
-        "completion_tokens": 257,
-        "total_tokens": 309,
-        "degraded_mode": false
-      },
-      "mcp_tools": [],
-      "rag_chunks": [],
-      "guardrail": {
-        "status": "Verified Grounded Dual-RAG",
-        "valid_citations": [],
-        "hallucinations_detected": 0
-      },
-      "total_latency_ms": 18718.21
+      "total_latency_ms": 8.78
     },
     "citations": []
   }
